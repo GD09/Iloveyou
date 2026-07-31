@@ -1,18 +1,6 @@
-@import "tailwindcss";
-
-@theme {
-  --color-primary: #FF4D8D;
-  --color-secondary: #FF7EB3;
-  --color-accent: #6A1B9A;
-  --color-romantic-bg: #FFF8FC;
-  --color-romantic-text: #222222;
-  --color-romantic-card: rgba(255, 255, 255, 0.7);
-  --color-romantic-border: rgba(255, 126, 179, 0.25);
-  
-  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-  --font-serif: 'Playfair Display', Georgia, serif;
-  --font-handwriting: 'Dancing Script', 'Caveat', cursive;
-}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
   --primary: #FF4D8D;

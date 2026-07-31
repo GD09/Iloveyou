@@ -64,11 +64,12 @@ export const timelineMemories: MemoryTimelineItem[] = [
 
 export interface GalleryPhoto {
   id: number;
-  title: string;
+  title?: string;
   caption: string;
   date: string;
   url: string;
-  rotateDeg: number;
+  rotateDeg?: number;
+  location?: string;
 }
 
 export const galleryPhotos: GalleryPhoto[] = [
@@ -77,6 +78,7 @@ export const galleryPhotos: GalleryPhoto[] = [
     title: "Sunset Whispers",
     caption: "Chasing golden hour by the ocean shore.",
     date: "Summer Memory",
+    location: "Cozy Beach",
     url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
     rotateDeg: -4
   },
@@ -85,6 +87,7 @@ export const galleryPhotos: GalleryPhoto[] = [
     title: "Coffee & Smiles",
     caption: "Your morning dimple before your first sip.",
     date: "Sunday Brunch",
+    location: "Corner Cafe",
     url: "https://images.unsplash.com/photo-1511920170033-f8396924c348?w=800&q=80",
     rotateDeg: 3
   },
@@ -93,6 +96,7 @@ export const galleryPhotos: GalleryPhoto[] = [
     title: "Under Starry Skies",
     caption: "Counting shooting stars and wishing for forever.",
     date: "Midnight Escape",
+    location: "Hilltop View",
     url: "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&q=80",
     rotateDeg: -2
   },
@@ -101,6 +105,7 @@ export const galleryPhotos: GalleryPhoto[] = [
     title: "Rainy Day Hugs",
     caption: "Warm blankets, hot cocoa, and your soft head on my chest.",
     date: "Cozy Afternoons",
+    location: "Home",
     url: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=800&q=80",
     rotateDeg: 5
   },
@@ -109,6 +114,7 @@ export const galleryPhotos: GalleryPhoto[] = [
     title: "Roadtrip Dreams",
     caption: "Wind in our hair, endless playlists, and open highways.",
     date: "Weekend Getaway",
+    location: "Pacific Highway",
     url: "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=80",
     rotateDeg: -3
   },
@@ -117,6 +123,7 @@ export const galleryPhotos: GalleryPhoto[] = [
     title: "First Anniversary",
     caption: "Looking at you and realizing I love you more each day.",
     date: "Special Milestone",
+    location: "Garden Restaurant",
     url: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=800&q=80",
     rotateDeg: 4
   }
