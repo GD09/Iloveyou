@@ -1,0 +1,41 @@
+{
+  "passcode": "2609",
+  "startDate": "2026-06-07",
+  "showGallery": false,
+  "galleryPhotos": [
+    {
+      "id": 1,
+      "url": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=800&q=80",
+      "caption": "Our First Date ❤️",
+      "date": "Feb 14, 2024",
+      "location": "Cozy Café"
+    },
+    {
+      "id": 2,
+      "url": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=800&q=80",
+      "caption": "Sunset Walks 🌅",
+      "date": "Mar 20, 2024",
+      "location": "Beach Pier"
+    },
+    {
+      "id": 3,
+      "url": "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800&q=80",
+      "caption": "Stargazing Nights ✨",
+      "date": "Apr 12, 2024",
+      "location": "Hilltop View"
+    }
+  ],
+  "finalLetter": "My Dearest Love,\n\nFrom the very first moment our paths crossed, my heart knew it had found its home. You brought warmth into cold days, quiet grace into noisy moments, and a love so profound that words often feel too small to contain it.\n\nThank you for your gentle patience, your infectious laughter, and the way you make even the simplest days feel like a grand, beautiful adventure.\n\nYou are my best friend, my confidante, my guiding star, and my entire world. Today and every day after, I promise to cherish you, stand by you, and love you more than yesterday but less than tomorrow.\n\nHappy Girlfriend Day, my gorgeous girl. Thank you for existing.\n\nForever and always,\nYours. ❤️",
+  "promises": [
+    {
+      "id": 1,
+      "title": "Always Listen",
+      "promise": "I promise to always listen to your thoughts and dreams with an open heart."
+    },
+    {
+      "id": 2,
+      "title": "Hold Your Hand",
+      "promise": "I promise to hold your hand through life's storms and celebrate every victory."
+    }
+  ]
+}
