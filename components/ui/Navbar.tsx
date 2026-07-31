@@ -23,10 +23,10 @@ export default function Navbar() {
 
   return (
     <motion.nav
-      initial={{ y: -50, opacity: 0 }}
-      animate={{ y: 0, opacity: 1 }}
+      initial={{ opacity: 0, y: -20 }}
+      animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6 }}
-      className={`fixed top-4 left-1/2 -translate-x-1/2 z-40 w-[92%] max-w-4xl rounded-full px-6 py-3 transition-all duration-300 flex items-center justify-between ${
+      className={`fixed top-4 left-0 right-0 mx-auto z-40 w-[92%] max-w-4xl rounded-full px-6 py-3 transition-all duration-300 flex items-center justify-between ${
         scrolled
           ? 'glass-panel shadow-lg backdrop-blur-xl border border-white/60'
           : 'bg-transparent'
